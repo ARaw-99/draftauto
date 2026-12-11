@@ -1,4 +1,4 @@
-# El Bixo: planos 2D automáticos para CATIA V5
+# DraftAuto: planos 2D automáticos para CATIA V5
 
 Motor en Python que **genera el plano 2D de una pieza 3D de CATIA V5 con un solo comando**: vistas, cotas, cajetín, PDF e informe.
 
@@ -6,7 +6,7 @@ Motor en Python que **genera el plano 2D de una pieza 3D de CATIA V5 con un solo
 
 <p align="center">
   <img src="docs/plano-NC01.png" width="520" alt="Plano generado automáticamente para la pieza NC01" />
-  <br><sub>Plano generado por El Bixo para una pieza de prueba: 15 de 15 cotas verificadas, en 52 s.</sub>
+  <br><sub>Plano generado por DraftAuto para una pieza de prueba: 15 de 15 cotas verificadas, en 52 s.</sub>
 </p>
 
 ## Qué hace
